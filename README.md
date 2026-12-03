@@ -56,8 +56,6 @@ etc .
 art by : @sammy from Pinterest!
 
                  
-don't bully me I'm testing something.
 
-![image alt](images.mp4)
 
 
