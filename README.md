@@ -6,6 +6,8 @@ I will be chronically offline in ponytown for a while because I'm grinding in da
 <details>
 <summary><drawings</summary>
 
+
+poop
 <details>
 
 
