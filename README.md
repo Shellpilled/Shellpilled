@@ -49,7 +49,15 @@ etc .
 ![image alt](Untitled79_20261203174010.png)
 
 </details>
+<details>
+ <summary>friends</summary>
+@bandabiblues — cool and very silly heh hi..
+@ziic0r — awesome and cool, loyal friend !!
+@veiled-eyes — my wifee 👀👀 
 
+
+ 
+</details>
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
 
