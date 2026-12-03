@@ -3,11 +3,36 @@ I will be chronically offline in ponytown for a while because I'm grinding in da
 
 
 
+
+
+
+
+⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
+
+
+
+
+
+![image alt](Untitled77_20261126151338.png)
+
+
+<img src="245.gif" alt="Description" width="15" height="15">
+
+
+
+
 <details>
-<summary><drawings</summary>
+<summary>poop</summary>
 
+---
+Proshippers .
+problematic people .
+racist people .
+other problematic medias .
+people who disrespect .
+insensitive people .
+etc .
 
-poop
-<details>
-
-
+★
+ 
+</details>
